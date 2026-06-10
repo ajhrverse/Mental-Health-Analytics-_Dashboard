@@ -1,0 +1,1201 @@
+age,gender,daily_social_media_hours,sleep_hours,screen_time_before_sleep,academic_performance,physical_activity,social_interaction_level,stress_level,anxiety_level,addiction_level,depression_label,addiction_level_group
+14,male,7.9,7.4,2.9,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+19,female,1.9,8.0,2.9,cukup baik,cukup aktif,extrovert,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+17,female,1.3,7.6,0.5,sangat baik,sangat pasif,extrovert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,7.4,6.9,1.6,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+15,female,4.7,4.9,3.0,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+19,female,7.4,4.4,2.4,cukup baik,cukup aktif,extrovert,tenang / normal,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+18,female,2.5,6.4,2.4,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,4.0,4.2,0.5,kurang baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,3.3,5.0,2.1,kurang baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+15,male,1.9,4.9,1.5,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,7.2,5.8,2.9,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+13,male,4.9,4.7,2.5,sangat baik,cukup aktif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+16,male,6.2,7.2,2.6,kurang baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,6.8,5.7,1.1,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+15,male,5.7,5.9,0.8,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,3.6,5.3,0.6,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,1.5,4.2,1.4,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+16,male,3.1,6.1,0.8,kurang baik,sangat aktif,extrovert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+16,female,6.7,6.8,1.9,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,1.2,7.6,1.0,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,3.4,4.6,2.1,kurang baik,sangat pasif,extrovert,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,4.1,7.4,2.4,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+18,male,5.3,4.9,1.2,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,2.3,7.6,0.5,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+18,female,2.4,6.7,1.9,cukup baik,sangat pasif,extrovert,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,1.5,7.2,2.5,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+14,female,5.7,8.7,0.6,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,2.0,7.1,0.9,cukup baik,sangat aktif,extrovert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,male,2.5,5.6,2.9,kurang baik,sangat pasif,introvert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,3.4,7.8,2.8,sangat baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,6.6,5.7,2.5,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+13,female,1.6,8.7,2.5,sangat baik,sangat pasif,extrovert,sangat stres,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+16,male,2.7,4.2,2.4,cukup baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,4.1,8.0,3.0,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+13,female,6.6,7.3,1.6,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,5.0,4.9,2.1,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+19,female,4.6,5.5,2.5,sangat baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,female,4.8,4.4,1.3,kurang baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,1.3,8.0,2.0,cukup baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+17,female,6.3,4.0,1.0,kurang baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+14,male,6.4,5.7,0.9,kurang baik,sangat aktif,extrovert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,1.6,8.6,2.4,sangat baik,sangat pasif,introvert,sangat stres,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,7.3,7.7,1.4,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+15,male,4.0,8.8,1.3,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+14,male,5.2,4.1,2.1,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+14,female,4.5,4.8,0.9,kurang baik,cukup aktif,introvert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+18,male,6.8,8.6,1.1,kurang baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+13,female,3.5,5.1,1.1,kurang baik,sangat aktif,sosialisasi moderat,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,2.3,6.3,3.0,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,male,1.2,8.5,1.8,sangat baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+13,male,6.2,7.1,2.2,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,4.5,4.1,1.9,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+18,male,2.9,4.5,2.5,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,female,5.8,8.5,2.3,cukup baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,6.8,6.5,2.7,cukup baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,7.4,8.6,0.9,kurang baik,sangat pasif,introvert,tenang / normal,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,4.5,5.0,2.5,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,6.4,5.3,2.4,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,male,7.3,4.2,1.3,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,7.1,5.6,0.6,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+18,male,1.6,5.1,2.7,sangat baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+15,female,1.5,4.7,1.0,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,4.3,5.8,0.7,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,2.5,6.7,2.0,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,7.9,5.1,1.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+17,male,2.7,8.0,2.6,sangat baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,male,3.1,8.2,1.5,kurang baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,5.8,7.6,0.7,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+14,female,3.9,7.0,2.8,cukup baik,sangat pasif,introvert,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+15,male,7.5,7.0,0.9,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,5.2,6.7,2.0,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,3.1,5.0,1.1,cukup baik,sangat aktif,introvert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+16,female,2.0,8.7,1.2,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,2.7,8.4,1.3,kurang baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+14,male,1.5,4.3,2.1,sangat baik,cukup aktif,introvert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,6.9,8.2,0.8,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,male,1.1,7.1,1.8,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,male,3.4,4.4,0.6,cukup baik,sangat pasif,introvert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+15,male,6.7,4.5,2.1,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,1.1,7.2,1.0,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,7.4,7.5,2.3,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,4.8,6.0,1.5,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,1.2,5.2,2.2,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.4,5.6,1.4,cukup baik,sangat aktif,extrovert,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,2.6,8.6,1.3,sangat baik,sangat aktif,extrovert,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,5.0,9.0,2.5,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,7.5,7.4,1.8,cukup baik,sangat pasif,introvert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,5.4,5.7,2.5,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+17,female,5.6,5.3,1.7,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+18,male,6.2,4.1,2.8,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,1,terindikasi depresi,pengguna terkontrol
+17,female,4.7,4.7,2.4,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+18,female,4.0,4.6,2.2,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,6.2,8.6,1.5,cukup baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+17,female,5.6,6.8,2.0,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,female,4.0,4.4,2.5,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+15,female,1.8,6.4,2.4,kurang baik,sangat aktif,sosialisasi moderat,tenang / normal,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+13,male,3.1,5.4,1.9,sangat baik,sangat pasif,introvert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,3.5,5.2,2.5,cukup baik,cukup aktif,extrovert,tenang / normal,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,7.4,6.4,2.2,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,8.0,5.5,1.4,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.1,4.1,1.6,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+18,female,2.4,6.3,1.3,cukup baik,sangat aktif,introvert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,1.6,4.2,1.5,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+18,male,5.8,6.7,1.9,cukup baik,sangat aktif,introvert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,2.7,6.6,1.9,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,4.0,4.5,1.0,sangat baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,3.2,8.8,1.2,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,male,1.6,4.3,0.6,sangat baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+14,male,2.3,8.0,2.5,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+17,male,7.7,8.5,1.2,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+16,male,4.8,7.1,0.6,cukup baik,cukup aktif,extrovert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+17,female,5.2,6.0,0.6,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+13,male,5.7,6.6,2.4,sangat baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,4.6,5.2,1.4,cukup baik,sangat aktif,introvert,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,4.3,7.5,2.7,kurang baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,4.1,8.6,3.0,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,6.5,8.1,2.0,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,female,7.8,8.8,2.1,sangat baik,cukup aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,6.5,4.1,2.7,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+17,female,3.2,4.2,0.6,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,2.4,4.1,0.8,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,4.0,8.1,2.1,kurang baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+17,female,6.0,8.8,1.3,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+18,male,1.2,8.0,1.7,cukup baik,sangat pasif,introvert,gelisah / stres ringan,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+16,male,5.7,5.8,2.8,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,6.5,8.1,2.3,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,6.6,5.6,0.8,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,6.0,7.2,1.5,kurang baik,sangat pasif,introvert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,1.1,8.0,2.7,kurang baik,sangat pasif,introvert,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,3.8,7.9,1.3,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+13,female,4.7,6.8,1.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,7.4,6.3,1.3,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+17,male,3.9,7.1,2.4,sangat baik,cukup aktif,extrovert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+18,male,3.1,5.7,2.9,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+16,female,2.6,8.8,1.7,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,5.0,6.9,0.6,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+18,male,4.5,8.1,1.6,sangat baik,cukup aktif,introvert,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,2.1,4.7,2.0,cukup baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+14,female,6.4,6.0,1.1,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,2.3,6.5,2.6,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,4.4,8.8,1.3,cukup baik,sangat pasif,introvert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+19,male,2.3,6.9,2.3,kurang baik,sangat aktif,sosialisasi moderat,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,male,4.3,4.4,0.7,cukup baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,3.9,5.2,1.8,kurang baik,cukup aktif,extrovert,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,2.9,7.5,0.9,cukup baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+14,male,2.1,8.5,1.1,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+14,male,2.1,5.0,1.4,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+16,male,3.8,5.7,1.3,sangat baik,sangat aktif,sosialisasi moderat,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+15,female,1.1,8.2,0.7,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+14,male,2.5,5.3,2.4,sangat baik,cukup aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,4.1,6.4,0.9,kurang baik,cukup aktif,extrovert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,3.0,8.6,1.5,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+13,female,3.9,5.0,0.7,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,7.0,8.9,0.6,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,3.6,8.9,1.9,kurang baik,sangat aktif,introvert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,7.6,7.6,2.7,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,1.3,4.5,0.7,cukup baik,cukup aktif,introvert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,female,2.1,7.8,2.1,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+15,female,2.7,8.8,1.9,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,7.5,8.0,2.0,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+16,female,6.1,8.8,1.7,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+19,male,2.4,7.4,1.2,kurang baik,sangat aktif,extrovert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,2.0,5.3,1.7,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+15,female,7.8,5.3,0.5,kurang baik,cukup aktif,introvert,sangat stres,kecemasan akut,3,terindikasi depresi,pengguna terkontrol
+16,female,6.8,7.2,2.5,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+17,male,8.0,4.6,2.6,cukup baik,sangat pasif,extrovert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,7.3,8.9,2.7,sangat baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+15,female,1.5,8.7,1.2,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+15,female,3.4,5.0,1.8,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,7.3,4.8,2.6,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,1.9,8.5,0.8,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+17,female,3.9,8.2,1.3,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+18,male,1.3,5.8,1.3,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+19,male,4.7,8.2,1.8,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+15,male,1.9,5.8,2.3,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,7.0,6.3,1.6,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+15,male,6.2,6.3,1.7,kurang baik,cukup aktif,extrovert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+14,male,3.2,8.0,1.3,kurang baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,4.5,7.9,1.4,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,1.1,6.1,2.5,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.9,8.0,2.8,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+17,male,5.1,5.0,2.2,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+15,male,1.6,6.9,2.3,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,7.2,8.0,1.4,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+17,female,1.4,6.9,2.4,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+17,female,6.6,8.0,2.2,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+15,female,3.5,6.3,0.8,cukup baik,sangat aktif,extrovert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,5.4,6.3,2.8,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+16,female,4.2,7.3,1.1,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,2.5,8.3,1.6,cukup baik,cukup aktif,extrovert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,3.8,6.0,3.0,kurang baik,sangat pasif,introvert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+13,male,1.8,8.9,1.2,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+14,male,5.4,5.6,1.8,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+14,female,7.7,6.1,0.8,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,female,4.1,8.0,1.7,kurang baik,cukup aktif,introvert,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+15,female,6.6,4.9,3.0,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,2.3,4.1,0.8,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+17,female,7.5,5.9,2.9,sangat baik,sangat aktif,introvert,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+18,male,7.1,8.0,2.9,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,1.7,6.3,1.5,cukup baik,sangat aktif,introvert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,male,7.9,5.8,0.8,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+16,female,4.0,7.9,1.9,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+15,female,1.2,8.1,2.0,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+19,male,3.5,8.4,1.7,kurang baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+17,male,1.1,6.8,2.0,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,female,1.6,4.1,1.6,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,2.5,8.9,2.9,cukup baik,sangat pasif,extrovert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+15,male,2.8,7.2,1.8,cukup baik,sangat pasif,introvert,gelisah / stres ringan,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,2.2,5.2,1.4,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,4.8,6.8,1.0,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,3.7,7.9,2.7,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,5.5,8.3,2.3,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,2.5,6.8,1.0,sangat baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,female,1.9,5.8,1.7,sangat baik,sangat pasif,introvert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.9,7.5,1.4,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+13,female,6.5,8.3,0.6,cukup baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+15,male,7.5,8.1,2.5,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+19,male,4.9,4.5,2.9,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,2.2,5.3,1.4,sangat baik,sangat pasif,introvert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+14,male,5.8,6.9,0.7,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,1.3,8.5,0.9,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,2.8,4.8,1.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,4.0,6.5,2.4,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,1.7,4.9,1.6,kurang baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,1.4,6.1,1.6,cukup baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+19,male,2.3,6.5,3.0,cukup baik,sangat pasif,extrovert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,male,3.8,5.3,1.0,kurang baik,cukup aktif,introvert,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+13,male,6.4,5.1,2.5,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+19,male,6.0,7.1,0.9,cukup baik,sangat pasif,introvert,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,1.9,7.8,2.1,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,2.4,8.5,2.4,cukup baik,cukup aktif,introvert,tenang / normal,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+14,female,2.7,5.1,2.4,kurang baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,male,1.5,7.2,1.7,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+18,male,7.7,7.3,1.8,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,male,2.9,5.1,2.2,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+16,male,7.6,4.3,2.7,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+18,male,5.7,8.4,2.4,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+19,male,1.2,5.0,1.5,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+16,female,2.4,6.2,1.6,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+17,female,6.2,5.1,2.0,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,4.7,5.1,2.2,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+19,male,5.3,6.7,0.7,sangat baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+19,female,6.0,6.0,0.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+16,female,7.8,4.7,2.1,kurang baik,sangat aktif,introvert,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,4.4,4.2,2.6,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,6.7,7.6,2.4,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,7.2,7.4,2.2,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,6.1,4.4,2.1,kurang baik,cukup aktif,introvert,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,5.4,8.7,1.9,cukup baik,cukup aktif,introvert,tenang / normal,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+19,male,2.7,7.7,0.7,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,female,7.9,7.2,1.5,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+13,male,4.6,7.3,1.6,cukup baik,sangat pasif,introvert,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+13,male,5.6,4.6,1.9,cukup baik,sangat pasif,introvert,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,6.5,6.4,0.7,sangat baik,cukup aktif,introvert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,5.9,7.2,0.9,sangat baik,sangat aktif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,female,1.1,5.1,2.2,kurang baik,cukup aktif,introvert,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,3.2,5.1,1.2,sangat baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+14,male,6.5,5.3,2.7,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,7.3,6.2,1.0,kurang baik,sangat pasif,introvert,tenang / normal,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+17,male,1.5,5.5,1.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+16,male,3.8,6.8,2.4,cukup baik,sangat aktif,introvert,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,3.6,8.6,2.8,cukup baik,cukup aktif,extrovert,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,3.6,4.3,2.9,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,female,5.3,7.4,1.2,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+19,male,4.4,4.3,0.8,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+18,male,7.7,4.7,1.4,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,7.1,4.5,2.4,sangat baik,sangat pasif,extrovert,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,4.9,6.8,1.0,cukup baik,sangat aktif,extrovert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+19,male,4.6,8.9,1.9,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,1.8,6.5,2.6,cukup baik,sangat aktif,extrovert,sangat stres,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,4.2,5.7,1.0,cukup baik,sangat pasif,extrovert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+16,male,1.5,6.7,0.5,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,7.0,8.9,2.8,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,6.5,7.8,1.5,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+19,female,4.3,5.9,2.1,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+16,male,7.2,7.7,2.5,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.0,4.1,1.9,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,3.8,5.4,1.7,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+17,female,3.0,6.9,2.3,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+14,female,7.0,7.8,1.1,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,4.6,5.3,2.3,kurang baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,3.4,8.9,2.6,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,3.5,6.7,2.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+14,female,4.4,7.3,2.7,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+14,female,1.8,8.2,2.2,cukup baik,sangat aktif,extrovert,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+17,male,3.9,7.7,1.0,kurang baik,sangat aktif,extrovert,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,4.4,5.7,1.0,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,2.0,8.7,1.9,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+17,male,7.2,8.8,2.5,sangat baik,sangat aktif,introvert,tenang / normal,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+19,male,4.4,6.4,0.9,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,male,7.2,4.8,1.4,kurang baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.4,6.5,0.8,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,1.5,4.1,1.3,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,1.8,8.0,2.8,cukup baik,cukup aktif,introvert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+17,female,3.7,5.3,0.7,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+13,male,6.4,8.3,1.3,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+19,male,6.4,6.7,2.4,kurang baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,1.1,9.0,2.9,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,1.3,7.8,2.6,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+17,female,4.4,6.0,1.2,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.8,5.0,1.8,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,3,terindikasi depresi,pengguna terkontrol
+14,female,6.9,6.4,0.9,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,female,4.8,6.8,0.8,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.5,8.6,1.9,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+15,female,6.7,7.0,2.2,cukup baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,male,3.8,4.8,1.9,sangat baik,sangat pasif,extrovert,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,3.0,8.6,1.5,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,7.8,7.1,0.8,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+14,female,7.8,4.3,2.6,cukup baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,6.6,9.0,1.5,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+13,female,7.3,6.4,2.3,cukup baik,cukup aktif,introvert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,6.6,4.4,1.1,kurang baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,5.6,8.1,3.0,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,8.0,5.4,2.8,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+13,female,1.3,8.9,2.6,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+15,female,5.9,6.9,1.4,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,2.0,8.8,0.9,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+19,female,1.4,6.6,1.8,cukup baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,6.4,6.7,0.8,sangat baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+15,male,7.6,7.9,0.8,sangat baik,sangat aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,7.9,5.5,0.6,sangat baik,cukup aktif,introvert,tenang / normal,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,5.1,4.1,2.8,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,3,terindikasi depresi,pengguna terkontrol
+18,male,6.4,7.4,1.5,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,7.2,6.7,0.9,kurang baik,cukup aktif,introvert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+18,female,2.9,4.6,2.3,cukup baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+19,male,1.5,7.3,2.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+14,male,5.4,8.1,1.8,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,male,7.2,4.1,1.3,kurang baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,7.0,5.9,1.3,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,7.5,6.7,1.1,sangat baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,1.4,7.0,1.8,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+16,female,6.1,8.1,1.4,cukup baik,sangat aktif,introvert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,1.4,5.2,1.7,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.4,4.1,2.0,sangat baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,female,2.1,8.2,0.9,kurang baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,5.0,4.3,1.1,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,female,4.4,4.3,1.9,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,3.4,8.6,0.8,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,1.2,6.4,1.3,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+14,male,5.5,7.3,1.4,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,2.3,7.8,3.0,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+13,female,1.4,7.4,0.5,kurang baik,cukup aktif,introvert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,3.0,7.0,0.9,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,male,2.8,5.0,2.5,sangat baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,7.0,6.9,1.0,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+13,female,1.6,8.4,1.4,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,4.2,8.4,1.2,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+17,male,4.9,8.6,3.0,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,female,3.6,4.1,2.9,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+19,male,1.8,6.0,2.3,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,female,2.7,5.4,2.6,kurang baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,1.2,5.2,1.0,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+18,female,6.2,6.7,1.4,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,1.6,6.2,1.9,kurang baik,sangat pasif,introvert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,female,5.1,7.4,1.3,cukup baik,sangat aktif,extrovert,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,5.2,8.2,2.8,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+14,male,4.1,5.1,2.0,sangat baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+19,female,5.4,4.4,2.3,cukup baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+13,male,2.4,8.4,1.6,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,1.7,5.6,1.4,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+18,male,6.0,6.1,0.9,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+17,male,7.2,6.1,0.8,sangat baik,sangat pasif,introvert,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+18,male,3.5,6.3,2.9,cukup baik,sangat aktif,extrovert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+15,female,3.8,4.4,1.9,kurang baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+18,female,4.5,8.0,1.5,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+16,female,7.3,7.2,0.5,cukup baik,sangat aktif,introvert,sangat stres,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+18,female,6.4,7.7,0.5,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+16,male,5.3,8.4,2.2,cukup baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,male,2.4,7.1,0.7,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,8.0,8.9,2.2,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,7.3,4.4,2.3,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+17,female,4.5,7.3,0.9,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+19,male,5.0,9.0,2.4,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+16,female,5.7,4.2,1.4,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+18,female,2.9,8.4,2.6,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,7.9,8.8,2.3,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,4.8,5.0,2.6,cukup baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+13,female,3.0,6.0,1.0,cukup baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+14,female,4.1,6.4,2.0,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+19,male,6.9,5.0,1.2,cukup baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+17,female,3.2,6.2,2.2,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,female,1.3,4.9,0.9,sangat baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+15,female,4.2,6.8,1.1,cukup baik,cukup aktif,extrovert,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+19,male,6.6,6.0,2.1,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.5,4.8,0.7,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,1,terindikasi depresi,pengguna terkontrol
+15,male,7.0,8.7,3.0,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+15,female,6.7,5.0,0.6,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+15,female,2.3,5.6,2.9,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+14,male,5.3,9.0,2.8,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,2.7,6.5,1.5,cukup baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,5.4,7.8,1.8,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,male,7.2,8.0,1.9,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,1.5,6.8,2.5,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+13,male,4.0,4.2,0.5,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+15,female,4.2,7.1,2.1,kurang baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,1.8,7.7,2.2,sangat baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+17,female,3.3,8.6,1.1,cukup baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+14,female,1.0,6.6,1.4,kurang baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,1.2,8.0,2.8,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,2.0,4.1,1.3,sangat baik,sangat aktif,introvert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,female,7.1,6.5,1.6,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,5.5,7.8,1.5,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,male,7.7,4.7,2.8,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,female,7.6,5.9,2.0,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+13,male,8.0,6.9,2.5,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+16,female,4.3,6.0,1.4,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,3.8,5.3,2.5,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+16,female,2.9,6.3,3.0,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,female,5.3,6.5,1.1,cukup baik,sangat aktif,introvert,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,5.7,7.5,2.4,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+18,female,2.8,7.4,1.0,sangat baik,sangat aktif,introvert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,2.8,6.1,2.9,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+13,female,1.1,7.0,1.9,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,2.0,5.0,2.6,cukup baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+16,female,6.5,5.3,1.8,kurang baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+16,female,7.5,7.8,1.3,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+16,female,3.1,7.9,1.2,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,5.9,7.0,2.3,cukup baik,sangat aktif,introvert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+15,male,7.9,4.1,0.7,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,5.1,7.4,0.7,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,1.9,5.8,2.1,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+17,male,8.0,8.7,1.5,sangat baik,sangat aktif,extrovert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,2.9,4.0,0.5,cukup baik,sangat pasif,extrovert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+14,male,4.3,8.4,0.9,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,1.1,6.4,3.0,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+16,male,4.9,5.7,1.2,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+14,male,6.1,7.6,1.4,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,2.7,6.5,1.6,kurang baik,sangat pasif,extrovert,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,7.8,7.4,0.7,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+18,male,4.2,6.5,1.4,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,4.4,5.5,2.7,cukup baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,1.4,7.8,0.6,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,3.7,7.2,0.6,cukup baik,sangat aktif,extrovert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+14,male,3.8,8.9,1.9,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+15,female,5.4,7.0,1.8,cukup baik,sangat pasif,introvert,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,4.0,4.3,1.8,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,3.5,5.8,1.8,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+17,male,1.3,8.3,1.0,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+14,male,5.6,8.8,0.9,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,female,2.4,5.5,0.6,sangat baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+16,male,2.0,7.8,2.8,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+15,male,6.6,8.6,1.5,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+17,female,2.3,6.4,2.4,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,6.4,5.4,1.4,kurang baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,3.5,5.9,1.3,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+18,female,1.7,8.5,1.0,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+14,male,4.1,8.2,1.7,kurang baik,cukup aktif,extrovert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,3.3,6.5,0.8,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+14,female,5.0,4.9,2.6,sangat baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+19,female,1.5,8.4,3.0,kurang baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,3.3,8.4,2.1,cukup baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+13,male,6.4,4.1,1.3,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,8.0,8.1,1.2,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+16,female,1.0,4.1,1.3,kurang baik,sangat pasif,introvert,tenang / normal,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+18,female,4.2,5.4,1.1,kurang baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+18,female,4.6,7.3,2.8,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,2.8,6.2,2.4,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+16,female,6.3,6.9,1.3,kurang baik,cukup aktif,introvert,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+17,female,7.2,7.0,1.3,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,4.5,6.7,2.2,sangat baik,sangat pasif,introvert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+18,male,5.3,5.1,1.2,cukup baik,sangat aktif,introvert,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+13,male,5.2,6.7,2.5,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.9,6.0,2.7,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,6.9,8.5,1.5,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,5.8,4.1,2.9,kurang baik,sangat pasif,extrovert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+19,male,7.0,8.3,2.1,cukup baik,cukup aktif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+14,female,3.0,8.3,2.7,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,6.3,7.9,1.7,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,5.5,4.9,2.6,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+17,female,2.2,7.5,2.2,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,1.4,4.5,1.4,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,male,4.5,4.4,1.9,kurang baik,sangat pasif,introvert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+14,female,6.1,5.7,2.0,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,3.3,5.7,2.0,sangat baik,sangat pasif,introvert,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+15,male,5.2,5.6,1.1,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+18,male,5.0,5.8,1.3,kurang baik,sangat pasif,introvert,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,1.8,5.9,1.9,cukup baik,cukup aktif,introvert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,2.3,4.5,0.7,cukup baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+14,male,2.7,6.3,0.6,sangat baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,7.4,7.5,1.7,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,6.2,4.6,1.1,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,2.3,8.8,1.0,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+18,male,1.8,5.2,1.4,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+16,female,1.3,4.9,2.6,cukup baik,sangat pasif,introvert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,2.1,4.4,2.1,cukup baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+14,male,3.9,7.7,1.4,cukup baik,sangat aktif,extrovert,tenang / normal,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+18,female,3.8,4.5,1.3,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,6.4,7.8,0.7,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,3.2,6.2,2.6,sangat baik,sangat aktif,extrovert,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+13,male,4.4,8.2,1.5,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,1.3,7.5,1.3,cukup baik,cukup aktif,introvert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+18,female,5.7,6.2,0.5,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,4.0,5.0,2.9,sangat baik,sangat pasif,introvert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+16,female,4.8,6.7,1.4,kurang baik,sangat pasif,introvert,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+19,male,5.8,7.5,1.9,kurang baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,5.8,8.9,1.1,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+13,male,3.2,5.1,1.6,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+16,female,5.2,4.0,2.4,kurang baik,sangat aktif,introvert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+17,male,2.4,6.0,0.7,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,7.4,5.9,2.6,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+18,female,7.1,4.8,2.1,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+16,male,6.5,7.4,1.9,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,7.4,7.0,1.8,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,3.9,6.4,1.7,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,4.6,8.6,2.0,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,1.5,6.7,1.0,sangat baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,5.8,7.1,1.1,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,6.4,4.9,2.1,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,2.1,8.2,2.4,cukup baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+17,female,2.2,6.5,3.0,kurang baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,5.5,7.4,2.9,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+17,female,6.6,7.4,2.2,cukup baik,cukup aktif,extrovert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+19,female,5.2,6.6,1.6,kurang baik,cukup aktif,introvert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+17,male,4.7,5.1,2.0,kurang baik,sangat aktif,introvert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+19,female,7.1,6.3,2.2,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+19,female,4.2,8.1,1.4,cukup baik,sangat aktif,introvert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,1.3,5.1,2.2,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,2.6,7.8,1.9,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,6.2,8.1,2.3,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,female,6.2,5.1,1.5,sangat baik,sangat pasif,extrovert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+18,male,4.8,8.5,2.8,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+18,female,3.0,4.6,2.0,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,4.7,8.2,2.7,cukup baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,4.4,5.1,1.4,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,2.3,7.3,2.3,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,3.1,6.9,1.9,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,2.9,7.5,0.6,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,1.8,4.4,0.6,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+15,female,2.0,4.7,1.3,sangat baik,cukup aktif,introvert,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,4.2,7.9,2.7,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,6.7,7.9,1.4,sangat baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,2.2,7.2,0.5,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,female,1.1,6.8,0.6,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+16,female,6.4,5.9,2.8,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+19,female,2.8,5.9,1.5,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,2.2,5.8,2.0,sangat baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+19,male,5.7,4.8,2.2,sangat baik,cukup aktif,introvert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,5.3,7.3,1.9,cukup baik,cukup aktif,extrovert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+14,male,3.1,8.8,1.5,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,1.7,4.9,0.6,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,6.7,7.3,2.8,kurang baik,cukup aktif,extrovert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+13,female,7.8,7.4,1.7,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,2.1,6.7,0.9,sangat baik,cukup aktif,introvert,tenang / normal,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+17,female,5.1,8.6,1.9,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+18,female,3.6,5.4,0.9,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,5.0,7.6,2.0,sangat baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+17,male,1.7,8.6,0.9,kurang baik,sangat aktif,introvert,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+17,male,6.8,4.7,0.6,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+14,male,3.8,7.5,0.5,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+16,male,2.1,7.7,1.1,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,3.2,4.0,2.0,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+18,male,1.9,5.6,2.3,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+13,female,3.5,6.8,1.5,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+15,female,4.5,7.7,0.9,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,6.0,5.0,2.5,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,3.6,4.8,2.2,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+19,male,5.2,6.9,2.3,kurang baik,sangat pasif,extrovert,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+13,male,2.7,6.9,1.4,cukup baik,cukup aktif,introvert,tenang / normal,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+16,female,2.8,7.1,1.4,sangat baik,sangat pasif,extrovert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,male,5.6,7.0,1.9,cukup baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,2.7,7.2,0.6,sangat baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,4.2,7.0,1.1,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+18,female,5.1,8.2,2.8,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+15,female,5.7,6.1,0.7,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,female,1.5,7.9,1.8,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,female,6.9,8.3,2.4,cukup baik,cukup aktif,extrovert,tenang / normal,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,male,4.7,7.9,2.9,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+15,female,2.7,8.5,0.8,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+13,female,6.1,6.4,2.8,cukup baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+17,female,5.0,7.3,1.9,sangat baik,sangat pasif,extrovert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+17,female,5.3,6.8,1.9,cukup baik,sangat aktif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+19,male,7.2,6.6,2.9,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+15,male,2.3,5.7,2.8,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,7.3,7.8,1.1,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,1.5,8.0,0.7,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,2.2,6.5,1.9,sangat baik,sangat pasif,introvert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,5.5,6.7,1.6,cukup baik,sangat aktif,extrovert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,2.1,5.2,2.5,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,4.5,5.4,1.2,sangat baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,male,3.9,5.8,0.7,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+14,male,5.8,5.1,2.6,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,7.2,4.2,2.5,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,3,terindikasi depresi,pengguna terkontrol
+17,female,2.9,7.5,1.4,cukup baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+17,male,6.2,7.4,0.6,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,female,1.1,4.9,2.6,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,5.2,4.3,1.3,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,10,terindikasi depresi,Kecanduan akut
+15,female,5.0,7.6,1.8,cukup baik,cukup aktif,extrovert,tenang / normal,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+13,female,2.3,8.7,1.2,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,female,5.2,5.6,1.5,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,4,terindikasi depresi,berisiko/kehilangan fokus
+13,female,3.5,8.7,1.4,cukup baik,cukup aktif,extrovert,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,3.5,4.2,1.5,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,7.7,4.2,2.6,kurang baik,sangat aktif,introvert,sangat stres,kecemasan akut,4,terindikasi depresi,berisiko/kehilangan fokus
+18,female,2.0,8.6,2.2,sangat baik,sangat aktif,introvert,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+13,female,5.1,4.5,2.7,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+16,male,2.0,7.9,2.4,cukup baik,sangat aktif,introvert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,4.7,8.4,1.9,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,6.9,6.1,2.4,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+18,male,5.9,4.4,2.7,kurang baik,sangat aktif,extrovert,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,2.7,6.3,1.3,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+16,male,7.9,8.0,1.6,cukup baik,cukup aktif,extrovert,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,7.4,5.5,1.8,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,9,terindikasi depresi,Kecanduan akut
+17,female,2.3,4.9,1.7,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,male,7.1,5.7,2.1,sangat baik,sangat aktif,introvert,tenang / normal,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,6.9,6.8,1.1,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,5.6,7.9,2.0,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+16,female,5.2,8.1,2.1,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+17,male,4.5,4.9,0.5,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+14,male,3.6,4.0,1.4,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,7.2,5.0,2.2,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+17,male,6.4,8.6,2.3,cukup baik,cukup aktif,introvert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,7.1,6.5,0.7,sangat baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+18,male,1.2,4.1,1.1,cukup baik,sangat aktif,introvert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,6.6,8.8,0.9,sangat baik,sangat pasif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,6.5,6.4,1.1,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+16,male,2.0,4.4,0.7,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,male,2.5,5.3,0.8,cukup baik,sangat pasif,extrovert,tenang / normal,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,2.1,8.8,2.3,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+16,female,7.1,8.8,1.8,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+19,female,6.8,4.4,2.1,sangat baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+13,male,5.2,5.4,0.8,kurang baik,sangat aktif,introvert,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+19,male,7.0,4.5,2.3,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,3,terindikasi depresi,pengguna terkontrol
+19,male,6.8,8.4,2.0,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+16,female,3.8,5.3,1.5,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,2.9,7.2,2.0,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,3.6,6.6,0.7,kurang baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+13,male,4.0,8.3,0.6,sangat baik,sangat pasif,introvert,tenang / normal,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,7.5,4.7,2.1,cukup baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+16,female,6.0,8.7,1.5,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,3.6,6.1,2.8,sangat baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+19,male,4.7,8.2,1.2,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+13,male,2.0,6.6,0.9,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.8,7.2,1.3,cukup baik,cukup aktif,extrovert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,5.9,7.4,0.7,cukup baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+19,male,7.7,8.4,2.8,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,2.2,5.4,1.2,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,7.7,7.6,2.9,sangat baik,sangat pasif,extrovert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,3.2,6.0,1.5,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+16,male,2.0,7.8,0.5,cukup baik,cukup aktif,extrovert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,6.2,5.2,1.0,sangat baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+19,female,2.4,8.7,1.6,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+15,male,3.4,8.0,1.0,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,6.0,4.2,0.9,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,9,terindikasi depresi,Kecanduan akut
+16,female,5.3,5.6,2.5,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,4,terindikasi depresi,berisiko/kehilangan fokus
+17,female,5.5,6.3,0.8,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,male,3.6,6.1,2.8,kurang baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,3.7,6.3,1.3,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+16,female,7.4,7.4,0.9,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.3,6.0,1.0,cukup baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,4.8,5.5,1.8,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,3.4,4.5,0.5,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,7.0,8.9,0.6,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,5.4,7.2,1.2,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,5.3,6.4,2.9,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+14,male,1.8,5.1,2.7,cukup baik,sangat pasif,introvert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,4.5,6.2,2.8,cukup baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,5.4,7.1,2.5,cukup baik,sangat aktif,introvert,tenang / normal,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+13,male,3.6,8.6,0.7,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+14,female,5.7,8.9,0.7,kurang baik,cukup aktif,extrovert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,5.5,7.3,2.5,sangat baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,5.3,4.7,1.1,sangat baik,sangat aktif,extrovert,sangat stres,kecemasan akut,10,terindikasi depresi,Kecanduan akut
+15,male,2.7,5.4,1.6,kurang baik,sangat pasif,extrovert,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+14,male,6.4,5.6,0.8,sangat baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,5.0,6.3,3.0,sangat baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,female,2.5,4.6,1.6,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,2.2,4.5,2.0,kurang baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,4.1,5.5,1.9,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+16,female,2.8,7.4,2.0,cukup baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,1.1,8.2,2.7,cukup baik,sangat pasif,extrovert,tenang / normal,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+13,male,7.0,5.7,1.6,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+18,male,2.6,7.9,2.3,kurang baik,sangat pasif,extrovert,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,2.6,6.1,1.4,kurang baik,sangat pasif,extrovert,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+14,male,3.4,4.6,2.0,kurang baik,sangat aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,7.9,5.7,1.6,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,5.1,5.3,2.6,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,female,2.8,6.4,1.4,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+19,female,3.4,4.3,0.7,kurang baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,6.3,6.9,1.0,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,1.1,4.6,2.5,sangat baik,sangat pasif,extrovert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,3.8,7.1,2.5,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,2.1,4.1,1.6,kurang baik,sangat aktif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,6.2,6.1,2.4,cukup baik,sangat aktif,extrovert,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+19,male,6.8,8.4,2.1,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+14,male,5.2,5.5,1.6,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,3.7,4.0,0.9,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+19,male,2.4,7.5,1.8,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,2.1,5.8,2.7,sangat baik,sangat aktif,introvert,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,2.6,4.2,0.7,cukup baik,sangat aktif,introvert,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+19,male,6.5,6.0,1.5,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+16,female,3.4,5.3,1.8,cukup baik,sangat pasif,introvert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,1.7,4.3,1.4,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,male,5.6,4.4,2.9,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,8.0,5.7,1.3,sangat baik,sangat pasif,extrovert,sangat stres,kecemasan akut,5,terindikasi depresi,berisiko/kehilangan fokus
+15,female,5.7,8.4,1.3,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,4.0,5.4,2.7,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+13,female,3.5,5.3,1.7,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+15,female,4.2,5.5,1.3,cukup baik,sangat pasif,introvert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+19,female,3.9,7.4,2.5,sangat baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+17,female,6.7,4.3,0.6,sangat baik,sangat pasif,introvert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+15,male,6.7,4.3,1.8,sangat baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+14,female,3.4,5.6,1.7,cukup baik,sangat pasif,extrovert,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,5.0,4.3,0.7,sangat baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,3.8,5.9,1.0,kurang baik,cukup aktif,introvert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+15,female,7.3,7.3,2.8,kurang baik,sangat pasif,introvert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,7.2,5.0,1.4,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,4,terindikasi depresi,berisiko/kehilangan fokus
+15,female,3.1,4.2,2.1,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+15,female,8.0,4.4,0.7,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,4.3,7.5,1.1,kurang baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+14,female,4.0,5.1,1.1,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+15,male,6.9,5.6,1.4,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+13,male,7.0,4.4,0.9,sangat baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,6.2,8.6,1.8,kurang baik,cukup aktif,extrovert,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+15,male,7.7,8.0,1.3,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,5.1,6.3,2.3,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+15,male,1.0,8.5,2.0,sangat baik,sangat aktif,extrovert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+15,female,1.1,4.6,1.8,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,7.0,4.9,1.2,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,2.7,7.8,1.8,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,male,2.5,4.2,1.4,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+18,female,2.3,4.3,0.9,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+17,female,2.7,6.6,1.6,cukup baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+14,male,3.2,5.4,2.6,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+18,female,3.8,5.3,2.3,cukup baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+14,female,4.1,5.4,2.4,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+13,female,2.3,6.6,1.4,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,8.0,4.7,0.6,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+15,female,2.9,6.4,0.7,cukup baik,sangat aktif,introvert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+19,female,4.4,5.0,2.8,cukup baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+18,female,3.1,6.8,2.0,sangat baik,cukup aktif,introvert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,7.9,7.5,2.0,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,1.2,7.0,2.2,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,4.0,7.4,2.7,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+18,male,1.0,7.1,0.8,kurang baik,sangat aktif,extrovert,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,7.9,5.7,2.4,sangat baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+14,male,6.2,4.4,0.7,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,3,terindikasi depresi,pengguna terkontrol
+16,female,2.5,5.4,2.3,cukup baik,sangat pasif,extrovert,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+16,male,4.7,8.2,2.6,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+16,male,6.3,6.5,1.0,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,7.5,5.4,2.3,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,7,terindikasi depresi,Kecanduan akut
+18,male,2.0,8.4,1.5,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,6.3,8.4,1.6,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+16,male,6.6,8.9,2.0,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,female,3.6,5.6,1.7,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+16,female,3.2,4.6,2.5,cukup baik,sangat aktif,introvert,sangat stres,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+13,female,3.1,6.4,1.6,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+18,male,6.7,8.8,1.9,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+17,male,6.6,8.2,0.7,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+14,female,7.0,4.5,1.6,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+16,female,4.8,5.1,2.1,kurang baik,sangat aktif,introvert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+13,female,5.8,6.3,1.1,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+19,female,6.0,6.3,2.8,sangat baik,sangat aktif,sosialisasi moderat,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,4.0,5.2,1.8,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,5.8,4.8,2.6,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+19,male,5.2,7.6,1.3,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,male,2.9,6.7,1.5,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,7.5,7.5,1.4,cukup baik,sangat aktif,introvert,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,5.8,6.1,1.2,sangat baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,7.6,5.8,1.9,cukup baik,sangat aktif,extrovert,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,1.3,7.6,0.6,cukup baik,sangat aktif,introvert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,3.7,5.7,1.3,cukup baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+18,male,3.6,4.7,2.5,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,6.4,6.9,2.9,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+13,male,6.0,4.8,2.6,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,female,1.3,7.7,1.9,kurang baik,cukup aktif,introvert,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,3.7,7.0,1.4,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,8.0,4.3,0.8,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,4.1,7.5,2.7,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,3.9,8.7,1.5,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,6.4,5.9,1.6,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,1.3,6.5,2.1,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+18,female,5.0,6.6,1.8,sangat baik,cukup aktif,extrovert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,5.5,5.2,1.4,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+13,female,7.6,7.9,3.0,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+19,female,6.3,5.7,2.3,kurang baik,sangat aktif,extrovert,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,2.0,5.9,2.9,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+15,male,4.0,4.5,1.9,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+14,male,4.9,5.5,1.6,cukup baik,sangat pasif,introvert,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+14,female,6.9,8.0,1.6,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+15,male,5.4,4.2,1.8,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,3.8,8.9,2.5,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+15,male,7.8,6.8,0.6,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,3.5,8.8,1.8,cukup baik,cukup aktif,introvert,tenang / normal,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+19,female,5.4,7.3,2.0,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,3.8,5.7,2.0,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,8.0,6.9,2.2,kurang baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+14,female,3.7,5.7,1.7,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,female,5.0,6.3,2.9,kurang baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,female,4.2,7.1,2.5,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+16,male,4.6,8.2,1.5,kurang baik,cukup aktif,introvert,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,5.5,5.0,0.9,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+19,female,1.8,4.5,2.8,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+14,female,6.6,6.2,1.8,kurang baik,sangat aktif,extrovert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+15,female,4.4,5.3,0.9,sangat baik,sangat pasif,extrovert,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,4.7,4.4,2.1,sangat baik,cukup aktif,introvert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,7.1,5.7,0.6,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,4.0,8.5,1.0,kurang baik,sangat pasif,introvert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,5.5,5.3,2.6,cukup baik,sangat aktif,introvert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,5.6,6.5,1.4,cukup baik,sangat pasif,extrovert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+14,female,3.7,7.1,1.7,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,1.8,7.4,2.3,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+16,female,7.6,4.2,2.8,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+18,male,5.7,8.0,2.5,cukup baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,6.1,7.0,2.7,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,female,6.0,7.2,0.6,kurang baik,cukup aktif,introvert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,3.1,4.2,2.4,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,7.6,6.0,2.0,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,male,6.0,5.3,2.7,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,3.5,5.3,2.7,sangat baik,sangat pasif,introvert,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+14,female,1.3,7.5,1.4,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+18,female,2.8,7.0,2.9,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+14,male,3.9,4.8,0.8,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,3.9,4.8,2.8,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+14,male,7.4,8.9,2.4,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+19,female,5.4,7.4,1.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+19,female,6.6,6.8,0.8,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,5.9,7.4,1.7,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,3.3,5.2,1.8,kurang baik,cukup aktif,introvert,tenang / normal,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+15,female,2.8,7.7,1.0,sangat baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,7.3,8.8,2.5,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+18,male,2.8,6.9,2.3,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+18,female,7.2,7.7,1.2,sangat baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+19,female,7.1,6.3,0.8,sangat baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,female,4.3,4.4,0.9,kurang baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+19,male,1.6,4.4,1.4,kurang baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,1.4,8.0,2.5,sangat baik,sangat aktif,introvert,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+18,female,3.2,6.8,2.3,cukup baik,sangat aktif,introvert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,1.5,8.0,0.5,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,7.5,5.1,2.6,sangat baik,cukup aktif,introvert,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+14,female,3.5,4.6,0.7,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+17,male,4.4,8.2,2.7,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+17,male,4.6,5.1,2.5,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,5.9,6.6,2.6,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+16,female,7.8,4.7,1.1,sangat baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+15,female,4.8,7.3,1.9,cukup baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+16,female,7.4,4.6,1.0,kurang baik,cukup aktif,introvert,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,2.7,7.9,1.2,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,female,5.3,6.4,1.1,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+16,female,3.6,4.4,2.4,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,2.5,5.7,2.1,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,4.5,7.0,1.5,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+18,female,1.9,5.1,2.9,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+17,male,3.8,7.7,0.7,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,female,3.9,4.0,1.8,kurang baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,1.1,8.7,2.1,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,3.9,8.7,1.1,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,8.0,8.1,2.5,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+14,female,1.2,8.5,2.3,sangat baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,2.2,6.1,0.9,sangat baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,4.2,6.8,1.4,kurang baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,6.0,5.6,1.1,kurang baik,sangat aktif,sosialisasi moderat,tenang / normal,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,5.4,4.9,0.6,cukup baik,sangat pasif,introvert,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+15,female,2.7,7.6,2.5,kurang baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+19,female,1.9,6.2,0.9,kurang baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+14,male,1.5,6.8,0.8,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,female,2.6,4.8,0.7,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,1.2,7.3,1.0,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,1.8,7.8,2.0,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,4.8,7.5,1.0,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,2.1,5.6,2.4,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,4.4,6.0,0.5,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+14,male,2.8,4.3,3.0,kurang baik,sangat aktif,sosialisasi moderat,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+15,male,3.5,4.5,2.7,kurang baik,cukup aktif,introvert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+15,male,6.8,6.6,2.1,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,male,7.0,5.2,1.4,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+17,female,7.5,8.1,2.8,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+17,female,2.5,4.4,2.0,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,6.5,5.4,2.1,cukup baik,sangat aktif,introvert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.7,4.4,2.0,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,8,terindikasi depresi,Kecanduan akut
+18,female,3.2,7.8,0.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,5.3,4.3,1.5,cukup baik,sangat pasif,extrovert,sangat stres,kecemasan akut,10,terindikasi depresi,Kecanduan akut
+14,male,5.0,5.2,0.5,sangat baik,sangat pasif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+19,male,6.1,7.1,2.3,cukup baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+17,male,4.2,7.3,2.6,cukup baik,sangat pasif,extrovert,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+15,male,4.7,8.2,2.3,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,1.6,5.8,0.6,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+14,female,1.7,6.5,2.7,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+18,male,4.6,4.1,1.4,kurang baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+13,female,2.5,6.8,2.8,cukup baik,sangat pasif,introvert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+16,female,4.2,6.3,1.2,sangat baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+19,female,1.2,4.8,1.7,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+15,male,2.7,7.2,2.9,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+13,male,1.5,5.2,0.8,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+15,male,3.2,5.6,0.7,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+19,female,7.3,7.4,1.5,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,2.0,8.2,1.0,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+19,male,2.5,7.1,1.9,kurang baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+16,female,7.7,4.7,2.9,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,3.9,7.9,2.1,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,3.5,6.1,2.7,sangat baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+17,male,4.9,6.4,2.5,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+14,male,3.4,5.8,3.0,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,2.5,4.6,2.2,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+16,male,4.8,5.4,0.9,kurang baik,sangat aktif,introvert,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,7.4,6.1,1.1,kurang baik,sangat aktif,extrovert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+16,female,2.1,4.8,1.3,kurang baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,2.1,6.8,2.2,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+16,male,1.8,4.9,2.3,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,6.8,5.4,0.9,cukup baik,sangat pasif,extrovert,sangat stres,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+18,male,7.9,4.1,2.8,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,7.6,6.0,2.9,cukup baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,6.1,5.8,1.8,sangat baik,sangat pasif,introvert,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,1.4,5.7,1.8,kurang baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+19,male,6.3,5.7,1.4,kurang baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+13,male,1.3,5.7,1.1,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+17,male,5.1,5.1,2.9,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+19,female,4.0,8.2,1.4,sangat baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+17,female,7.6,7.3,1.9,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+19,male,3.8,7.4,2.6,kurang baik,sangat pasif,introvert,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,male,5.2,4.7,2.4,cukup baik,cukup aktif,extrovert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+13,male,5.0,8.6,0.7,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,female,7.4,8.3,1.4,sangat baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,6.1,6.8,0.8,cukup baik,cukup aktif,introvert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,7.4,6.7,2.0,kurang baik,cukup aktif,introvert,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,3.5,4.4,1.5,cukup baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,male,5.1,6.3,1.6,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+17,male,4.8,6.0,2.1,kurang baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+14,male,7.5,7.6,2.8,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,4.7,8.7,2.0,cukup baik,sangat aktif,introvert,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+19,male,3.3,8.5,1.2,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+16,female,6.9,5.8,0.6,sangat baik,sangat pasif,extrovert,sangat stres,kecemasan akut,10,terindikasi depresi,Kecanduan akut
+15,male,5.4,4.2,1.5,cukup baik,sangat pasif,extrovert,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,5.2,7.7,2.7,cukup baik,cukup aktif,extrovert,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,3.3,6.5,1.3,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+15,female,7.3,7.6,1.9,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,7.6,4.9,0.6,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+17,male,1.7,7.0,0.8,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+18,male,1.5,5.6,2.9,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,7.3,8.5,1.5,sangat baik,cukup aktif,introvert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+14,male,2.8,6.2,1.2,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,1.2,7.4,2.7,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,2.5,8.9,1.2,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+17,male,4.8,5.6,1.6,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,6.4,4.2,1.1,cukup baik,sangat pasif,extrovert,sangat stres,kecemasan akut,4,terindikasi depresi,berisiko/kehilangan fokus
+16,female,6.6,6.1,1.7,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+14,female,3.5,5.7,2.4,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+14,female,2.4,6.3,2.8,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.9,4.3,0.8,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,female,7.4,5.0,2.0,cukup baik,cukup aktif,introvert,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+15,female,4.6,5.3,3.0,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,male,7.3,5.8,2.9,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+17,female,2.9,4.5,0.9,sangat baik,sangat pasif,introvert,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,5.3,8.4,0.6,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,7.2,8.2,2.9,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,2.6,7.9,1.8,sangat baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,3.6,4.8,1.0,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,3.6,6.5,1.1,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+15,female,1.8,5.5,1.6,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,female,1.8,7.6,1.2,cukup baik,cukup aktif,extrovert,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,7.4,8.4,1.9,sangat baik,cukup aktif,extrovert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,4.8,4.3,2.2,kurang baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,2.4,6.8,1.0,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+15,male,5.4,5.2,0.6,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,10,terindikasi depresi,Kecanduan akut
+17,female,3.5,8.5,2.2,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+18,female,3.0,5.0,2.0,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,female,3.3,7.4,0.9,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,5.5,5.1,2.7,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+15,male,3.8,8.3,2.6,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+17,male,5.7,8.7,2.0,cukup baik,sangat aktif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,female,4.7,8.0,1.1,kurang baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,4.0,6.7,0.6,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,5.3,6.8,0.7,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+17,male,3.8,4.7,1.2,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,6.0,4.1,2.4,cukup baik,cukup aktif,extrovert,tenang / normal,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+15,male,2.2,4.5,1.3,cukup baik,sangat aktif,introvert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,4.3,8.4,2.1,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+19,female,7.5,4.5,2.7,kurang baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,5.3,6.8,2.9,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,7.0,6.9,2.1,cukup baik,cukup aktif,extrovert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,2.1,4.6,2.0,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,7.3,7.3,2.8,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+17,female,2.6,6.5,1.5,sangat baik,sangat pasif,extrovert,sangat stres,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,5.4,4.9,1.5,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,6.9,6.2,0.6,kurang baik,sangat pasif,introvert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,3.0,5.5,2.1,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,1.3,4.5,2.3,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+15,male,6.2,6.4,1.4,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+15,male,3.6,5.5,1.2,kurang baik,sangat aktif,introvert,tenang / normal,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+18,female,6.5,6.7,2.5,cukup baik,sangat pasif,extrovert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,female,5.3,6.6,0.6,cukup baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,4.6,5.3,1.3,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+18,male,7.7,6.6,1.6,sangat baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+19,male,7.1,8.4,1.8,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+16,male,3.9,7.5,2.1,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,female,7.5,8.6,0.9,kurang baik,sangat aktif,extrovert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,5.8,7.5,2.2,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,female,7.6,7.3,2.9,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+19,female,4.4,7.4,2.8,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,4.6,4.6,2.5,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+18,female,7.0,8.9,0.7,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+16,female,3.6,8.8,1.2,kurang baik,sangat pasif,introvert,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,3.0,6.6,0.9,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,female,7.2,6.4,2.9,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,5.6,5.9,2.0,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+14,female,2.0,4.7,1.1,cukup baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,4.4,5.1,2.8,kurang baik,sangat pasif,extrovert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+13,male,3.5,5.8,1.2,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+13,male,6.5,6.5,1.5,kurang baik,sangat pasif,introvert,tenang / normal,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,male,4.4,8.8,2.3,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,3.1,4.2,0.8,kurang baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,7.8,4.2,2.1,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,9,terindikasi depresi,Kecanduan akut
+19,female,2.1,4.4,2.2,kurang baik,cukup aktif,extrovert,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,5.5,5.7,2.3,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,5,terindikasi depresi,berisiko/kehilangan fokus
+15,female,5.7,7.2,2.4,kurang baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+15,female,5.0,6.3,1.5,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,7.5,4.0,0.5,sangat baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+17,male,2.2,7.1,1.1,kurang baik,cukup aktif,introvert,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+15,female,7.3,4.1,2.1,cukup baik,sangat pasif,introvert,sangat stres,kecemasan akut,1,terindikasi depresi,pengguna terkontrol
+17,male,2.7,7.5,1.5,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,1.6,8.6,2.6,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+14,male,4.0,4.9,2.7,kurang baik,sangat pasif,extrovert,sangat stres,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,6.3,4.7,2.4,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,6.8,7.1,2.9,cukup baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,6.6,8.1,2.0,sangat baik,sangat aktif,introvert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,4.0,4.2,0.9,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+13,male,1.6,5.0,2.7,kurang baik,sangat aktif,introvert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,5.3,8.2,1.9,sangat baik,sangat aktif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+19,female,7.4,4.4,1.4,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,5,terindikasi depresi,berisiko/kehilangan fokus
+18,female,2.3,8.7,0.6,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+16,male,7.6,6.1,0.8,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,7.6,7.6,2.4,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,female,3.4,4.7,0.5,cukup baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+18,female,2.3,4.2,0.9,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+18,male,5.0,4.3,1.1,kurang baik,sangat pasif,extrovert,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,3.8,7.1,0.5,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+16,male,3.7,7.6,1.2,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,1.4,8.6,2.4,cukup baik,cukup aktif,introvert,tenang / normal,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,1.8,4.9,2.7,kurang baik,sangat pasif,introvert,tenang / normal,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+19,male,1.5,5.8,1.1,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+18,female,5.5,5.5,1.8,kurang baik,sangat pasif,extrovert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+15,male,4.9,5.2,0.7,cukup baik,sangat pasif,introvert,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,7.2,7.0,2.3,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+16,female,6.8,7.2,1.1,kurang baik,sangat aktif,introvert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+13,female,2.2,7.7,2.1,kurang baik,sangat aktif,introvert,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+16,female,5.9,7.0,0.8,kurang baik,sangat aktif,introvert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,female,2.2,7.5,1.4,cukup baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+19,female,2.4,4.2,1.2,sangat baik,cukup aktif,introvert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,4.1,7.6,1.0,kurang baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+18,female,4.5,7.0,2.7,cukup baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+14,female,4.6,5.9,1.4,kurang baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,4.5,6.1,2.8,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.0,5.2,2.6,kurang baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,4.1,6.4,1.4,kurang baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,7.5,7.6,1.8,cukup baik,sangat aktif,extrovert,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,4.2,5.5,1.8,sangat baik,sangat aktif,introvert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+14,female,7.2,5.0,2.9,sangat baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,4.8,6.0,0.6,kurang baik,sangat pasif,extrovert,tenang / normal,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+17,female,7.3,6.7,1.0,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+13,male,3.9,4.5,1.6,kurang baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,5.5,4.0,2.4,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+15,male,7.5,6.3,2.8,cukup baik,sangat aktif,introvert,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,male,1.8,6.9,2.7,cukup baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+16,male,2.6,5.1,0.9,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,female,5.5,6.0,2.8,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+15,female,3.6,7.1,0.9,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,7.6,5.4,1.9,cukup baik,cukup aktif,introvert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+13,male,7.9,7.1,0.7,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+15,male,2.6,6.8,1.7,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,5.7,6.4,0.9,sangat baik,cukup aktif,extrovert,tenang / normal,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+13,female,7.1,5.7,1.2,sangat baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,female,1.3,8.7,0.9,sangat baik,sangat pasif,introvert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+13,female,1.1,6.7,2.0,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,3.3,9.0,0.7,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,7.4,7.2,1.8,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.8,8.3,2.8,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+18,female,4.6,6.8,1.5,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+18,female,2.5,7.1,1.6,sangat baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,4.0,8.0,2.0,cukup baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+17,female,6.6,8.0,1.9,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,2.9,5.8,1.6,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+14,male,7.2,5.7,2.7,cukup baik,sangat pasif,introvert,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+13,female,2.9,5.3,1.0,sangat baik,sangat aktif,extrovert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,7.3,5.7,2.9,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+16,female,3.7,9.0,1.5,cukup baik,sangat aktif,introvert,gelisah / stres ringan,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,7.0,4.8,1.7,cukup baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+15,male,4.0,8.4,2.3,cukup baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,2.7,7.5,2.8,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,7.2,5.7,0.7,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,7.9,7.0,2.7,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+14,female,5.1,5.3,2.3,kurang baik,sangat pasif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,6.4,7.7,0.7,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+16,female,4.4,4.2,2.0,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+16,male,7.0,7.4,2.6,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+17,female,7.8,5.7,1.2,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,5.0,6.2,1.0,kurang baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,6.6,5.3,1.1,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+18,male,2.6,8.6,2.7,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,5.8,4.4,1.8,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,5.6,6.8,2.3,cukup baik,cukup aktif,extrovert,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+18,male,4.6,4.3,2.9,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+19,male,1.4,4.7,0.5,sangat baik,sangat aktif,extrovert,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,2.9,8.2,2.3,kurang baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+16,female,7.9,6.3,2.7,cukup baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,3.5,6.8,2.3,kurang baik,cukup aktif,introvert,sangat stres,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,3.8,7.9,1.2,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,2.9,8.7,0.9,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+17,male,3.5,4.6,0.7,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+16,male,4.8,8.6,1.8,kurang baik,sangat aktif,extrovert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+13,male,5.8,7.2,1.1,cukup baik,sangat pasif,introvert,sangat stres,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+16,female,6.1,7.5,2.5,cukup baik,sangat pasif,introvert,sangat stres,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+14,female,4.3,7.8,0.5,sangat baik,cukup aktif,extrovert,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+15,female,7.8,4.6,3.0,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,6,terindikasi depresi,berisiko/kehilangan fokus
+15,female,5.2,7.5,1.1,sangat baik,sangat pasif,introvert,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+17,male,3.5,4.3,2.2,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+16,female,6.5,4.6,1.8,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+17,male,4.7,7.2,2.7,kurang baik,cukup aktif,introvert,tenang / normal,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,2.5,6.3,1.8,kurang baik,sangat pasif,extrovert,sangat stres,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+19,female,5.5,7.4,2.0,cukup baik,sangat aktif,extrovert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+15,female,3.5,8.0,1.9,cukup baik,cukup aktif,extrovert,sangat stres,cemas ringan,1,tidak terindikasi depresi,pengguna terkontrol
+14,female,4.6,7.0,1.6,cukup baik,cukup aktif,introvert,tenang / normal,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+13,female,3.5,6.9,1.6,kurang baik,cukup aktif,introvert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+19,male,1.6,8.6,1.4,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,3.2,5.9,0.7,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+19,female,1.7,7.0,2.7,kurang baik,sangat pasif,extrovert,gelisah / stres ringan,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+14,male,6.4,4.3,2.3,sangat baik,cukup aktif,introvert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+13,female,3.3,6.4,1.0,kurang baik,cukup aktif,introvert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,1.2,6.8,2.6,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,9,tidak terindikasi depresi,Kecanduan akut
+13,female,2.5,7.8,1.4,cukup baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,2.2,5.1,2.3,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,5.2,7.1,1.9,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,7.9,8.7,2.5,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,male,5.6,8.0,2.4,cukup baik,sangat pasif,introvert,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,3.9,4.2,2.1,kurang baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+18,female,1.8,6.1,2.7,cukup baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,5.8,5.1,1.2,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+18,female,2.2,4.4,1.7,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,male,6.9,4.6,2.5,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,2,terindikasi depresi,pengguna terkontrol
+14,female,5.7,6.7,2.6,kurang baik,sangat aktif,extrovert,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,male,7.5,5.6,2.3,kurang baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+13,male,5.2,6.4,2.5,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,7,tidak terindikasi depresi,Kecanduan akut
+16,male,7.2,6.9,2.1,kurang baik,cukup aktif,introvert,tenang / normal,cemas ringan,10,tidak terindikasi depresi,Kecanduan akut
+19,male,2.0,4.3,0.8,cukup baik,cukup aktif,introvert,sangat stres,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+13,female,4.7,6.8,1.4,sangat baik,cukup aktif,extrovert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+14,male,5.6,4.5,1.4,kurang baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+18,female,4.5,4.0,2.9,cukup baik,sangat aktif,sosialisasi moderat,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,female,1.1,9.0,1.2,cukup baik,sangat aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+18,female,5.3,4.6,1.5,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,3.5,5.3,2.5,kurang baik,cukup aktif,introvert,tenang / normal,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+15,male,6.5,6.2,1.2,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+14,male,7.0,6.7,1.9,kurang baik,cukup aktif,introvert,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,4.0,4.1,0.9,cukup baik,sangat aktif,introvert,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+15,female,1.7,5.3,1.5,sangat baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+14,female,7.8,4.7,2.2,sangat baik,cukup aktif,introvert,gelisah / stres ringan,kecemasan akut,2,tidak terindikasi depresi,pengguna terkontrol
+15,female,5.2,6.7,3.0,cukup baik,cukup aktif,introvert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+19,female,7.9,5.8,2.1,sangat baik,cukup aktif,extrovert,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+17,male,5.9,6.6,1.3,kurang baik,cukup aktif,introvert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+13,female,2.6,8.5,1.9,cukup baik,sangat aktif,extrovert,gelisah / stres ringan,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,6.3,4.8,1.2,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,3,terindikasi depresi,pengguna terkontrol
+19,female,4.5,8.4,2.1,cukup baik,sangat aktif,introvert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,male,5.3,4.7,2.8,cukup baik,sangat pasif,extrovert,tenang / normal,kecemasan akut,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,5.2,7.4,2.5,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+15,male,3.3,6.1,1.2,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+14,female,1.1,5.4,1.6,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+17,female,5.0,7.3,1.2,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+15,female,7.4,8.6,1.4,kurang baik,sangat aktif,introvert,sangat stres,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+15,female,7.4,8.9,2.9,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+17,male,6.6,5.2,2.2,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+13,female,7.1,7.2,1.1,sangat baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+15,female,1.1,8.6,2.3,sangat baik,sangat pasif,introvert,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+13,female,3.6,8.7,0.8,kurang baik,cukup aktif,introvert,gelisah / stres ringan,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+16,male,5.1,4.6,1.1,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,7.3,7.8,1.0,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,female,7.7,7.5,1.4,kurang baik,sangat pasif,introvert,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+13,female,7.9,4.1,1.6,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,female,5.5,5.8,2.5,kurang baik,cukup aktif,introvert,gelisah / stres ringan,rendah / stabil,8,tidak terindikasi depresi,Kecanduan akut
+19,male,4.0,7.8,0.6,sangat baik,sangat aktif,extrovert,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+15,female,7.9,4.7,1.5,cukup baik,sangat pasif,introvert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,5.5,8.2,0.5,cukup baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,7,tidak terindikasi depresi,Kecanduan akut
+17,female,7.6,7.1,1.1,kurang baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,6,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,1.3,4.4,0.9,cukup baik,sangat pasif,extrovert,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,7.3,7.0,2.2,kurang baik,cukup aktif,sosialisasi moderat,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+18,male,4.3,6.7,2.5,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,7.1,7.7,1.9,kurang baik,cukup aktif,extrovert,sangat stres,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,5.7,6.4,1.9,cukup baik,cukup aktif,extrovert,gelisah / stres ringan,kecemasan akut,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+18,female,5.2,7.3,1.7,cukup baik,cukup aktif,introvert,sangat stres,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+17,male,3.1,7.7,2.2,sangat baik,cukup aktif,sosialisasi moderat,tenang / normal,cemas ringan,8,tidak terindikasi depresi,Kecanduan akut
+13,male,3.0,6.2,0.8,sangat baik,cukup aktif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+17,female,6.0,4.2,2.2,kurang baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+13,male,5.9,8.6,1.9,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+15,male,5.1,5.5,0.7,kurang baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,8,tidak terindikasi depresi,Kecanduan akut
+19,female,3.5,4.9,0.5,sangat baik,sangat aktif,extrovert,sangat stres,cemas ringan,3,tidak terindikasi depresi,pengguna terkontrol
+16,male,5.3,5.3,2.4,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,1,tidak terindikasi depresi,pengguna terkontrol
+13,female,4.1,7.5,1.7,cukup baik,sangat aktif,sosialisasi moderat,tenang / normal,cemas ringan,9,tidak terindikasi depresi,Kecanduan akut
+18,male,4.1,6.7,2.1,kurang baik,sangat pasif,sosialisasi moderat,sangat stres,rendah / stabil,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+15,male,6.3,6.8,1.8,cukup baik,sangat aktif,extrovert,sangat stres,cemas ringan,5,tidak terindikasi depresi,berisiko/kehilangan fokus
+19,female,6.6,9.0,2.9,kurang baik,sangat aktif,sosialisasi moderat,tenang / normal,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+19,male,1.4,4.5,2.3,sangat baik,sangat pasif,sosialisasi moderat,tenang / normal,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+19,male,2.4,9.0,2.4,cukup baik,sangat pasif,extrovert,gelisah / stres ringan,rendah / stabil,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,1.6,5.4,2.0,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
+18,male,2.0,8.9,0.8,cukup baik,sangat pasif,sosialisasi moderat,gelisah / stres ringan,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+17,female,7.4,7.4,2.0,sangat baik,sangat aktif,extrovert,sangat stres,rendah / stabil,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,1.6,4.8,2.4,cukup baik,sangat aktif,introvert,sangat stres,kecemasan akut,10,tidak terindikasi depresi,Kecanduan akut
+17,female,3.8,8.4,0.9,sangat baik,sangat aktif,extrovert,tenang / normal,rendah / stabil,2,tidak terindikasi depresi,pengguna terkontrol
+19,male,8.0,4.7,0.5,kurang baik,cukup aktif,sosialisasi moderat,sangat stres,kecemasan akut,6,terindikasi depresi,berisiko/kehilangan fokus
+13,male,7.8,5.9,1.5,cukup baik,sangat aktif,extrovert,sangat stres,rendah / stabil,10,tidak terindikasi depresi,Kecanduan akut
+13,female,7.2,8.1,2.1,cukup baik,sangat pasif,sosialisasi moderat,tenang / normal,rendah / stabil,7,tidak terindikasi depresi,Kecanduan akut
+17,male,2.0,4.5,1.7,cukup baik,sangat pasif,sosialisasi moderat,sangat stres,cemas ringan,2,tidak terindikasi depresi,pengguna terkontrol
+18,female,6.8,6.6,2.0,cukup baik,cukup aktif,introvert,tenang / normal,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+16,male,2.3,8.0,1.9,kurang baik,sangat pasif,extrovert,sangat stres,cemas ringan,4,tidak terindikasi depresi,berisiko/kehilangan fokus
+14,female,1.7,8.7,0.7,sangat baik,cukup aktif,extrovert,tenang / normal,rendah / stabil,1,tidak terindikasi depresi,pengguna terkontrol
+15,male,3.9,8.5,2.1,cukup baik,cukup aktif,extrovert,sangat stres,kecemasan akut,9,tidak terindikasi depresi,Kecanduan akut
+16,female,4.7,6.5,1.0,cukup baik,cukup aktif,sosialisasi moderat,gelisah / stres ringan,kecemasan akut,3,tidak terindikasi depresi,pengguna terkontrol
